@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPExchange",
-            url: "https://github.com/tradplus/pod_TPExchange_sdk/releases/download/13.8.80/TPExchange-13.8.80.xcframework.zip",
-            checksum: "e06fb6739632acea5adbdd7df3f7428042f2f2e84b113f62f72f25c1e01ba9da"
+            url: "https://github.com/tradplus/pod_TPExchange_sdk/releases/download/13.8.90/TPExchange-13.8.90.xcframework.zip",
+            checksum: "78f2e4bfee48bcab50e7383abf13ab6013e7b7b8908d3ec50cf9c0eeb9017d7d"
         ),
     ]
 )

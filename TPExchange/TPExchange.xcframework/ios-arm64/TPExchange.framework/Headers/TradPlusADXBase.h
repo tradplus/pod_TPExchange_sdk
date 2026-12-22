@@ -15,6 +15,8 @@ NS_ASSUME_NONNULL_BEGIN
 
 - (void)clear;
 
+/// 当前广告回包中的素材 ID。
+@property (nonatomic,readonly,nullable)NSString *crid;
 @property (nonatomic,copy)NSString *ecpm;
 @property (nonatomic,copy)NSString *placementId;
 @property (nonatomic,assign)BOOL parseCNData;
